@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omkar's Ramen — Omkar Unde | AI & Full-Stack Portfolio</title>
+  <meta name="description" content="Interactive 3D Cyberpunk Ramen Stall Portfolio of Omkar Unde — AI Intern, MERN & Machine Learning Developer." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas class="webgl" id="webgl-canvas"></canvas>
+
+  <!-- Loading Overlay -->
+  <div id="loading-overlay" class="overlay overlay-loading">
+    <div class="ramen-loader">
+      <svg viewBox="0 0 120 120" class="ramen-svg" aria-hidden="true">
+        <path class="steam s1" d="M40 36 C36 26, 46 20, 42 10" />
+        <path class="steam s2" d="M60 36 C56 26, 66 20, 62 10" />
+        <path class="steam s3" d="M80 36 C76 26, 86 20, 82 10" />
+        <line x1="28" y1="46" x2="104" y2="28" stroke="#00f0ff" stroke-width="4" stroke-linecap="round" />
+        <line x1="28" y1="53" x2="106" y2="40" stroke="#ff007f" stroke-width="4" stroke-linecap="round" />
+        <path d="M22 56 H98 C98 84, 78 96, 60 96 C42 96, 22 84, 22 56 Z" fill="none" stroke="#ffffff" stroke-width="4.5" />
+        <path d="M45 96 L42 106 H78 L75 96" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" />
+      </svg>
+      <p id="loading-text" class="loading-text">Cooking Your Ramen... 0%</p>
+    </div>
+  </div>
+
+  <!-- Start Screen -->
+  <div id="start-overlay" class="overlay overlay-start hidden">
+    <div class="start-inner">
+      <p class="start-kicker">OMKAR UNDE • AI &amp; FULL-STACK DEVELOPER</p>
+      <button id="start-btn" class="start-btn" type="button">START</button>
+      <p class="start-sub">Interactive 3D Cyberpunk Ramen Portfolio</p>
+    </div>
+  </div>
+
+  <!-- Minimal HUD -->
+  <header id="hud" class="hud hidden">
+    <div class="hud-brand">
+      <span class="brand-dot"></span>
+      <span>OMKAR'S RAMEN</span>
+    </div>
+    <nav class="hud-nav" aria-label="Portfolio Stations">
+      <button class="nav-pill active" data-station="home" type="button">Street</button>
+      <button class="nav-pill" data-station="projects" type="button">Projects</button>
+      <button class="nav-pill" data-station="about" type="button">About Me</button>
+      <button class="nav-pill" data-station="credits" type="button">Arcade / Certs</button>
+      <a class="nav-pill nav-link" href="https://github.com/GloryBeast" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <button id="back-street-btn" class="back-street-btn hidden" type="button">← Back to Street</button>
+
+  <div id="hud-hint" class="hud-hint hidden">
+    Drag to look around • Scroll to zoom • Click neon signs or screens to explore
+  </div>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/screens.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
